@@ -19,7 +19,7 @@ function App() {
   const verdictRef = useRef(null);
 
   useEffect(() => {
-    Papa.parse("/grad-students.csv", {
+    Papa.parse(import.meta.env.BASE_URL + "grad-students.csv", {
       download: true,
       header: true,
       skipEmptyLines: true,
